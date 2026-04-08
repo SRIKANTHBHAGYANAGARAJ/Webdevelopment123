@@ -1,0 +1,24 @@
+#red{
+    background-color: red;
+}
+#green{
+    background-color: green;
+}
+#blue{
+    background-color: blue;
+}
+#yellow{
+    background-color: yellow;
+}
+#orange{
+    background-color: orange;
+}
+.color-title {
+    
+    font-weight: normal;
+    
+}
+.img{
+    width: 200px;
+    height: 200px;
+}
